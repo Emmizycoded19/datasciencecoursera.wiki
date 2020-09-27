@@ -1,0 +1,2 @@
+Welcome to the datasciencecoursera wiki!
+Music is often functional because it is something that can promote human well-being by facilitating human contact, human meaning, and human imagination of possibilities, tying it to our social instincts. Cognitive systems also underlie musical performance and sensibilities
